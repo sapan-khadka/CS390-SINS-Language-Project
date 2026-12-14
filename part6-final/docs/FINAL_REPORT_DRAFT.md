@@ -78,7 +78,7 @@ The testing strategy combines automated unit tests with complete SINS source pro
 
 The final suite contains programs covering arithmetic, operator precedence, variables, assignments, print statements, comparisons, conditional statements, loops, functions, scope, and strings. Additional programs intentionally contain an invalid character, invalid syntax, an undefined variable, and division by zero. These error programs confirm that failures are detected and reported instead of causing unexplained interpreter crashes.
 
-Before submission, the group will run the full automated test suite and every complete test program. The observed outputs and error messages will be compared with the expected results. The final README will document the commands required to reproduce these tests.
+Final verification on December 14, 2026 confirmed that all 32 final-stage unit tests passed. All ten supplied complete feature programs executed successfully, and all four intentional error programs produced the expected error categories. The observed feature outputs were reviewed manually. Reproduction commands and verification limitations are documented in the root README and docs/TEST_RESULTS.md.
 ## 13. Major Challenges
 One major challenge was integrating work completed by multiple members on separate branches. Several members modified related files, including the parser, AST nodes, and interpreter. This created merge conflicts that had to be resolved carefully so that newer function and scope behavior was preserved while the string extension was added.
 
